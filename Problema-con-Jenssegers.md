@@ -1,7 +1,7 @@
 # Paquete Jenssegers
-Para poder correr mongodb en nuestro proyecto necesitamos este paquete de composer, pero aveces ocasiona algunos problemas, en especial cuando tratamos de usarlo en conjunto con otros paquetes como sanctum de laravel.
+Para poder correr mongodb en nuestro proyecto necesitamos este paquete de composer, pero aveces ocasiona algunos problemas, en especial cuando tratamos de usarlo en conjunto con **otros** paquetes `como sanctum de laravel`.
 
-Errores comunes:
+### Errores comunes:
 
 
 ## Generacion de Tokens de Sanctum:
